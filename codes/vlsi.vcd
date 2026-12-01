@@ -1,5 +1,5 @@
 $date
-	Tue Sep 22 22:58:30 2026
+	Tue Sep 22 23:55:21 2026
 $end
 $version
 	Icarus Verilog
@@ -8,80 +8,61 @@ $timescale
 	1s
 $end
 $scope module Testbench $end
-$var wire 1 ! qbar $end
-$var wire 1 " q $end
-$var reg 1 # clk $end
-$var reg 1 $ j $end
-$var reg 1 % k $end
-$var reg 1 & rst $end
+$var wire 1 ! out $end
+$var reg 1 " clk $end
+$var reg 1 # in $end
+$var reg 1 $ reset $end
 $scope module v1 $end
-$var wire 1 # clk $end
-$var wire 1 $ j $end
-$var wire 1 % k $end
-$var wire 1 ! qbar $end
-$var wire 1 & rst $end
-$var reg 1 " q $end
+$var wire 1 " clk $end
+$var wire 1 # in $end
+$var wire 1 $ reset $end
+$var parameter 2 % s0 $end
+$var parameter 2 & s1 $end
+$var parameter 2 ' s2 $end
+$var parameter 2 ( s3 $end
+$var reg 2 ) next_state [1:0] $end
+$var reg 1 ! out $end
+$var reg 2 * state [1:0] $end
 $upscope $end
 $upscope $end
 $enddefinitions $end
 $comment Show the parameter values. $end
 $dumpall
+b11 (
+b10 '
+b1 &
+b0 %
 $end
 #0
 $dumpvars
-0&
-0%
-0$
-0#
+bx *
+bx )
+x$
+x#
 0"
-1!
+x!
 $end
-#5
-1#
-#10
-0#
-#12
-1&
-#15
-1#
-#20
-0#
-#25
-1#
-#30
-0#
-#32
+#2
+b0 )
+0!
+b0 *
 1$
-#35
-0!
+#5
 1"
-1#
-#40
-0#
-#42
-1%
-#45
-1!
+#10
 0"
+#12
+b1 )
 1#
-#50
-0#
-#55
-0!
-1"
-1#
-#60
-0#
-#65
-1!
-0"
-1#
-#70
-0#
-#72
 0$
-#75
-1#
-#80
+#15
+b1 *
+1"
+#17
+b10 )
 0#
-#82
+#20
+0"
+#24
+b1 )
+1#

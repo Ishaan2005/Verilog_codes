@@ -1,3 +1,4 @@
+/*
 //101 melay overlap 
 module lpw(input clk,rst,in,output reg out);
 parameter s0 = 2'b00;
@@ -139,10 +140,11 @@ end
 endcase
 end
 endmodule
+*/ 
 
 
 //101 moore non overlap
-module lpw(input in, clk, reset, output reg out);
+module vlsi(input in, clk, reset, output reg out);
 parameter s0 = 2'b00;
 parameter s1 = 2'b01;
 parameter s2 = 2'b10;
