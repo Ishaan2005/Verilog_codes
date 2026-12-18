@@ -17,6 +17,9 @@ $monitor($time,"in = %b,reset = %b, out = %b",in,reset,out);
 #10 reset = 0;in = 1;
 #5 in = 0;
 #7 in = 1;
+#16 in = 1;
+#18 in = 0;
+#17 in = 1;
 $finish;
 end
 endmodule
